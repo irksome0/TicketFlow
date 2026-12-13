@@ -1,5 +1,4 @@
 # TicketFlow
-Diploma project
 
 ## Vercel deployment
 
